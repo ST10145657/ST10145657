@@ -15,6 +15,8 @@
 
 ## 👨‍💻 About Me
 
+I'm a passionate Full Stack Developer from South Africa with a strong interest in building software that solves real-world problems.
+
 ## 🛠️ Tech Stack
 
 <p align="center">
@@ -22,8 +24,6 @@
 <img src="https://skillicons.dev/icons?i=cs,dotnet,java,js,html,css,react,nodejs,bootstrap,git,github,vscode,visualstudio,mongodb,mysql,azure" />
 
 </p>
-
-I'm a passionate Full Stack Developer from South Africa with a strong interest in building software that solves real-world problems.
 
 🎓 Bachelor of Computer and Information Sciences in Application Development
 
@@ -38,7 +38,7 @@ I'm a passionate Full Stack Developer from South Africa with a strong interest i
 ---<p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;ASP.NET+Core+MVC+Developer;UI%2FUX+Designer;Azure+Cloud+Enthusiast;Always+Building+Something+New" />
 </p>
-### Design Tools
+Design Tools
 
 <p align="center">
 
