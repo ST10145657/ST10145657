@@ -1,4 +1,14 @@
-## Hi there 👋
+<div align="center">
+
+# 👋 Hi, I'm Mnqobi Khuboni
+
+### Full Stack Developer • Software Engineer • UI/UX Designer
+
+*"Building software that solves real-world problems through thoughtful design and clean code."*
+
+</div>
+
+---
 
 <!--
 **ST10145657/ST10145657** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
