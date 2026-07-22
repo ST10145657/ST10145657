@@ -27,19 +27,19 @@
 
 ---
 
-## 👨‍💻 About Me
+# 👨‍💻 About Me
 
-I'm a passionate Full Stack Developer from South Africa with a strong interest in building software that solves real-world problems.
+I'm a **Full Stack Developer** from **South Africa** with a passion for building software that combines clean functionality with great user experiences.
 
-🎓 Bachelor of Computer and Information Sciences in Application Development
+I enjoy developing modern web applications, exploring cloud technologies, and designing intuitive interfaces. My goal is to create software that is not only functional, but also meaningful and enjoyable to use.
 
-💻 Passionate about Web Development, Cloud Computing and UI/UX Design
+### 🌱 Currently
 
-🎨 I also create designs using Canva and Figma
+- 🎓 Bachelor of Computer and Information Sciences in Application Development
+- ☁️ Expanding my Microsoft Azure knowledge
+- 🎨 Designing with Canva & Figma
+- 🚀 Building real-world software projects
 
-☁️ Currently expanding my Azure Cloud knowledge
-
-🚀 Always learning new technologies and improving my development skills.
 
 ## 🛠️ Tech Stack
 
