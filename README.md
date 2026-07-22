@@ -41,28 +41,54 @@ I enjoy developing modern web applications, exploring cloud technologies, and de
 - 🚀 Building real-world software projects
 
 
-## 🛠️ Tech Stack
+# 🛠️ Tech Arsenal
+
+## 💻 Programming Languages
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=cs,dotnet,java,js,html,css,react,nodejs,bootstrap,git,github,vscode,visualstudio,mongodb,mysql,azure" />
-
+<img src="https://skillicons.dev/icons?i=cs,java,js,html,css,mysql" />
 </p>
+
+## 🌐 Frontend Development
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;ASP.NET+Core+MVC+Developer;UI%2FUX+Designer;Azure+Cloud+Enthusiast;Always+Building+Something+New" />
+<img src="https://skillicons.dev/icons?i=react,bootstrap,html,css" />
 </p>
 
-### 🎨 Design Tools
+## ⚙️ Backend Development
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=figma,ps" />
-
+<img src="https://skillicons.dev/icons?i=dotnet,nodejs" />
 </p>
 
-- 🎨 Canva
-- 📋 Microsoft Project
+## ☁️ Cloud & Databases
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=azure,mongodb,mysql" />
+</p>
+
+**Also Experienced With**
+
+- Microsoft SQL Server
+- Azure SQL Database
+- Entity Framework Core
+
+## 🎨 UI / UX & Design
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=figma" />
+</p>
+
+- Canva
+- Microsoft Project
+
+## 🛠️ Development Tools
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,postman,androidstudio" />
+</p>
+
+---
 
 # 🚀 Featured Projects
 
