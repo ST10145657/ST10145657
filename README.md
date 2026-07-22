@@ -231,7 +231,7 @@ A childcare management solution developed during Work Integrated Learning to sim
 - Database-driven application
 - Practical software engineering
 
-🔗 **Repository:** *(Add link here)*
+🔗 **Repository:** *https://github.com/LindoNJOKO/QuantumVara-WIL-Project.git*
 
 </td>
 
