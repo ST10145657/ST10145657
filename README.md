@@ -40,6 +40,68 @@ I enjoy developing modern web applications, exploring cloud technologies, and de
 - 🎨 Designing with Canva & Figma
 - 🚀 Building real-world software projects
 
+# ⭐ Core Expertise
+
+<table>
+<tr>
+
+<td align="center" width="33%">
+
+### 💻 Full Stack Development
+
+Building responsive and scalable web applications using modern technologies.
+
+</td>
+
+<td align="center" width="33%">
+
+### ☁️ Cloud Computing
+
+Developing cloud-ready solutions with Microsoft Azure services.
+
+</td>
+
+<td align="center" width="33%">
+
+### 🎨 UI/UX Design
+
+Designing intuitive and engaging user experiences with Figma and Canva.
+
+</td>
+
+</tr>
+
+<tr>
+
+<td align="center">
+
+### 🗄 Database Design
+
+Creating efficient relational databases and data-driven applications.
+
+</td>
+
+<td align="center">
+
+### ⚙ Software Engineering
+
+Applying software engineering principles to create maintainable and scalable solutions.
+
+</td>
+
+<td align="center">
+
+### 🚀 Continuous Learning
+
+Always exploring new technologies and improving my development skills.
+
+</td>
+
+</tr>
+
+</table>
+
+---
 
 # 🛠️ Tech Arsenal
 
