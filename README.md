@@ -18,12 +18,11 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-ST10145657-181717?style=for-the-badge&logo=github)](https://github.com/ST10145657)
 
-<!-- Add these later -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Coming_Soon-0077B5?style=for-the-badge&logo=linkedin)](#)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Coming_Soon-0A66C2?style=for-the-badge&logo=google-chrome)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mnqobi%20Khuboni-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mnqobi-khuboni-533462289)
 
 </div>
+
+---
 
 ---
 
