@@ -154,7 +154,155 @@ Always exploring new technologies and improving my development skills.
 
 # 🚀 Featured Projects
 
+<table>
+
+<tr>
+
+<td width="50%" valign="top">
+
+## 🐾 Happy Hearts Pet Store
+
+A modern **ASP.NET Core MVC** pet store built to provide an engaging shopping experience for pet owners.
+
+**🛠 Tech Stack**
+
+- ASP.NET Core MVC
+- C#
+- SQL Server
+- Bootstrap
+- HTML5 & CSS3
+- Azure (Planned)
+
+**✨ Highlights**
+
+- Responsive user interface
+- Product browsing by pet category
+- Clean MVC architecture
+- Modern UI/UX design
+
+🔗 **Repository:** *(Add link here)*
+
+</td>
+
+<td width="50%" valign="top">
+
+## 💰 Cash Management System
+
+A desktop application developed to manage financial transactions while demonstrating object-oriented programming and database integration.
+
+**🛠 Tech Stack**
+
+- C#
+- .NET
+- SQL Server
+- Windows Forms
+
+**✨ Highlights**
+
+- Financial record management
+- Database integration
+- CRUD functionality
+- Business logic implementation
+
+🔗 **Repository:** *(Add link here)*
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+## 🏫 Crèche Management System
+
+A childcare management solution developed during Work Integrated Learning to simplify administration and daily operations.
+
+**🛠 Tech Stack**
+
+- C#
+- SQL Server
+- .NET
+
+**✨ Highlights**
+
+- Child record management
+- Administrative dashboard
+- Database-driven application
+- Practical software engineering
+
+🔗 **Repository:** *(Add link here)*
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🤖 AI Human Verification
+
+> 🚧 **Currently in Development**
+
+An upcoming project focused on identifying human users through behavioural analysis and AI-assisted verification.
+
+**Planned Technologies**
+
+- ASP.NET Core
+- React
+- Azure
+- Machine Learning
+
+**🎯 Goal**
+
+Build a modern verification platform capable of distinguishing between genuine users and automated bots.
+
+</td>
+
+</tr>
+
+</table>
+
+---
+
 # 🏢 My Organization
+
+<div align="center">
+
+## 🚀 Mnqobi-Projects
+
+**Building software that solves real-world problems through innovation, thoughtful design, and modern technologies.**
+
+<a href="https://github.com/Mnqobi-Projects">
+<img src="https://img.shields.io/badge/Visit%20Organization-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+### 📂 What You'll Find
+
+💻 Full Stack Development Projects
+
+☁️ Cloud Computing Experiments
+
+🎨 UI / UX Design Concepts
+
+📱 Modern Web Applications
+
+🤖 Artificial Intelligence Projects
+
+🚀 Future Software Ideas
+
+---
+
+### 🌟 Featured Repository
+
+🐾 **Happy Hearts Pet Store**
+
+A modern ASP.NET Core MVC application designed to provide an engaging shopping experience for pet lovers.
+
+> More featured repositories will be added as new projects are completed.
+
+---
 
 # 🎓 Education
 
