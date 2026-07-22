@@ -19,7 +19,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-ST10145657-181717?style=for-the-badge&logo=github)](https://github.com/ST10145657)
 
 <!-- Add these later -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Coming_Soon-0077B5?style=for-the-badge&logo=linkedin)](#)
+[![LinkedIn](www.linkedin.com/in/mnqobi-khuboni-533462289)](#)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Coming_Soon-0A66C2?style=for-the-badge&logo=google-chrome)](#)
 
