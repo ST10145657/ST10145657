@@ -1,13 +1,27 @@
 <div align="center">
 
 # 👋 Hi, I'm Mnqobi Khuboni
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;ASP.NET+Core+MVC+Developer;UI%2FUX+Designer;Azure+Cloud+Enthusiast;Always+Building+Something+New" />
-</p>
 
 ### Full Stack Developer • Software Engineer • UI/UX Designer
 
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=850&lines=Full+Stack+Developer;ASP.NET+Core+MVC+Developer;Cloud+Enthusiast;UI%2FUX+Designer;Building+Software+That+Matters" />
+
+<br>
+
 *"Turning ideas into modern, scalable software."*
+
+</div>
+
+---
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-ST10145657-181717?style=for-the-badge&logo=github)](https://github.com/ST10145657)
+
+<!-- Add these later -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Coming_Soon-0077B5?style=for-the-badge&logo=linkedin)](#)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Coming_Soon-0A66C2?style=for-the-badge&logo=google-chrome)](#)
 
 </div>
 
