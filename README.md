@@ -35,10 +35,11 @@ I'm a passionate Full Stack Developer from South Africa with a strong interest i
 
 </p>
 
----<p align="center">
+<p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;ASP.NET+Core+MVC+Developer;UI%2FUX+Designer;Azure+Cloud+Enthusiast;Always+Building+Something+New" />
 </p>
-# 🎨 Design Tools
+
+### 🎨 Design Tools
 
 <p align="center">
 
