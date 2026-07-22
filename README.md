@@ -306,10 +306,81 @@ A modern ASP.NET Core MVC application designed to provide an engaging shopping e
 
 # 🎓 Education
 
+## 🎓 Bachelor of Computer and Information Sciences
+**Application Development**
+
+**Institution**
+- Eduvos (formerly Varsity College Durban North)
+
+**Key Areas of Study**
+
+- 💻 Software Engineering
+- 🌐 Full Stack Development
+- ☁️ Cloud Development
+- 🗄️ Database Systems
+- 📱 Mobile Application Development
+- 🧠 System Analysis & Design
+- 🌍 Network Engineering
+- 📋 Project Management
+
+---
+
+## 📚 Continuous Learning
+
+I'm committed to continuous learning and regularly expand my knowledge in:
+
+- Microsoft Azure
+- ASP.NET Core
+- React
+- Cloud Architecture
+- UI/UX Design
+- Artificial Intelligence
+- Software Architecture
+
+---
+
 # 🎨 Design Portfolio
 
-# 📊 GitHub Stats
+Alongside software development, I enjoy designing clean, modern, and user-friendly digital experiences.
 
+### 🎨 Design Tools
+
+- Figma
+- Canva
+- Microsoft Project
+
+### I Create
+
+- UI/UX Designs
+- Website Wireframes
+- Application Mockups
+- Branding Concepts
+- User Flows
+- Interactive Prototypes
+
+---
+
+# 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ST10145657&show_icons=true&theme=transparent"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ST10145657&layout=compact&theme=transparent"/>
+
+</div>
+
+---
+# 🎯 Current Goals
+
+- 🚀 Build impactful software that solves real-world problems
+- ☁️ Expand my Microsoft Azure expertise
+- 🌐 Develop modern full-stack web applications
+- 🤖 Explore Artificial Intelligence and Machine Learning
+- 📱 Continue improving my UI/UX design skills
+- 🌍 Contribute to open-source projects
+
+---
 
 <!--
 **ST10145657/ST10145657** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
