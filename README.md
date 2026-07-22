@@ -204,7 +204,7 @@ A desktop application developed to manage financial transactions while demonstra
 - CRUD functionality
 - Business logic implementation
 
-🔗 **Repository:** *(Add link here)*
+🔗 **Repository:** *https://github.com/ST10145657/CashQuest1.git*
 
 </td>
 
